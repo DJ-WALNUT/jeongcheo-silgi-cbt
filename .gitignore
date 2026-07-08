@@ -1,0 +1,6 @@
+node_modules/
+dist/
+scripts/pages/
+*.log
+.DS_Store
+.exp_tmp/
